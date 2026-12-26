@@ -147,7 +147,7 @@ function installModeration(client) {
                 delete state[key];
                 save(state);
 
-                await m.react('🔓').catch(() => {});.
+                await m.react('🔓').catch(() => {});
             }
 
         } catch (e) {
