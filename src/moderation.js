@@ -125,7 +125,7 @@ function installModeration(client) {
                     { reason: `QuickSetup lock by ${m.author.id}` }
                 );
 
-                // Successful lock: no reply.
+                await m.react('🔒').catch(() => {});
 
             } else {
                 if (!state[key]) {
@@ -147,7 +147,7 @@ function installModeration(client) {
                 delete state[key];
                 save(state);
 
-                // Successful unlock: no reply.
+                await m.react('🔓').catch(() => {});.
             }
 
         } catch (e) {
