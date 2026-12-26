@@ -38,6 +38,13 @@ This early release does not assign roles, delete channels or offer automatic set
 ## Contributing
 
 Issues and pull requests are welcome. Describe the problem, reproduction steps and expected behavior. Never include bot tokens or private server data. Run `npm run check` before submitting changes.
+## What's new
+- Automatic read-only permissions for announcement and information channels.
+- Channel locking and unlocking commands.
+- 🔒 and 🔓 reaction confirmations.
+- Persistent lock states across restarts.
+- Moderator permission checks.
+- Help command.
 
 ## License
 
